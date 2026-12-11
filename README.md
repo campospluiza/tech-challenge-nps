@@ -69,7 +69,7 @@ Rode os notebooks na ordem 01 → 02 → 03.
 - Quadro kanban: Backlog → Doing → Review → Done. Uma issue por pergunta do enunciado.
 - Fluxo: issue → branch (`tipo/descricao-curta`, ex.: `feat/limpeza-base`) → pull request → review → merge na `main`.
 - Ninguém faz merge do próprio PR. Todo notebook é revisado por outra pessoa.
-- Rituais: planning na segunda (30 min), daily assíncrona no grupo (fiz / vou fazer / travado em), review no domingo (30 min) com retro de 10 min.
+- Rituais: planning no primeiro dia de cada sprint (30 min), daily assíncrona no grupo (fiz / vou fazer / travado em), review no último dia (30 min) com retro de 10 min.
 
 ### Combinados de código
 
@@ -81,11 +81,12 @@ Rode os notebooks na ordem 01 → 02 → 03.
 
 ## Cronograma
 
+Replanejado em 11/12, quando o repo e o quadro foram compartilhados. A entrega continua em 18/01.
+
 | Sprint | Datas | Foco |
 | --- | --- | --- |
-| 1 | 02–08/12 | Setup, limpeza da base, etapas 1 e 2 |
-| 2 | 09–15/12 | EDA, detratores, ponto de ruptura, perfis |
-| 3 | 16–22/12 | Checkpoint de insights, baseline do modelo |
-| Festas | 23/12–04/01 | Só tarefas assíncronas |
-| 4 | 05–11/01 | Modelo final, uso prático, slides |
-| 5 | 12–18/01 | README, vídeo, teste do repo do zero, entrega |
+| 1 | 11–15/12 | Setup, limpeza da base, dicionário, etapas 1 e 2. Base tratada até 15/12 |
+| 2 | 16–22/12 | EDA, detratores, ponto de ruptura, perfis. Checkpoint de insights em 22/12 |
+| Festas | 23/12–04/01 | Só tarefas assíncronas: baseline do modelo, pipeline em `src/` |
+| 3 | 05–11/01 | Modelo final, uso prático, slides |
+| 4 | 12–18/01 | README, vídeo, teste do repo do zero, entrega em 18/01 |
