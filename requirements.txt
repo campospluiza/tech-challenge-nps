@@ -1,0 +1,7 @@
+# Versões a fixar pelo Data Engineer depois de testar o ambiente
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyterlab
